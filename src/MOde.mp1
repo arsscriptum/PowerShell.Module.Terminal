@@ -1,0 +1,27 @@
+
+
+
+function Get-TerminalMode {
+    [CmdletBinding(SupportsShouldProcess)]
+    param
+    (
+        [Parameter(Mandatory = $false, Position = 0)]
+        [ValidateSet("Core","PowerShell","Dos", "Git")]
+        [string]$Mode = 'Core'
+        [Parameter(Mandatory = $false)]
+        [Alias("a")]
+        [switch]$Admin,
+        [Parameter(Mandatory = $false)]
+        [Alias("q")]
+        [switch]$Quake,
+        [Parameter(Mandatory = $false)]
+        [ValidateSet("h","v")]
+        [string]$Split,
+        [Parameter(Mandatory = $false)]
+        [Alias("t")]
+        [switch]$NewTab
+
+    )
+
+    [string]$ModeId = ''
+    
