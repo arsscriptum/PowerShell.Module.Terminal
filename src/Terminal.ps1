@@ -1,14 +1,14 @@
-﻿#╔════════════════════════════════════════════════════════════════════════════════╗
+#╔════════════════════════════════════════════════════════════════════════════════╗
 #║                                                                                ║
-#║   Terminal.ps1                                                                 ║
+#║   Terminal.ps1                                                              ║
 #║                                                                                ║
 #╟────────────────────────────────────────────────────────────────────────────────╢
-#║   Guillaumep  <guillaumep@luminator.com>                                       ║
-#║   Copyright (C) Luminator Technology Group.  All rights reserved.              ║
+#║   Written by Guillaume Plante <guillaumeplante@eaton.com>                      ║
+#║                                                                                ║
+#║   Copyright (C) 2025 Eaton Corporation. All rights reserved                    ║
+#║   This file and its contents are proprietary and confidential.                 ║
+#║   Unauthorized copying or distribution is prohibited.                          ║
 #╚════════════════════════════════════════════════════════════════════════════════╝
-
-
-
 [CmdletBinding(SupportsShouldProcess)]
 param
 (
